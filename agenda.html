@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas Felices - Agenda su cita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+  }
+
+  body {
+    background-color: rgba(255, 229, 204, 0.3);
+  }
+
+  header {
+    background-color: rgb(255, 200, 204);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    flex-wrap: wrap; 
+  }
+
+  .logo-container {
+    display: flex;
+    align-items: center; 
+    gap: 12px;
+  }
+
+  .logo-container h1 {
+    font-size: 22px;
+    color: #5a4037;
+    margin: 0;
+  }
+
+  .logo {
+    height: 70px;
+    width: auto;
+    border-radius: 10px;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #5a4037;
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 5px;
+  }
+
+  nav a:hover,
+  nav a:active {
+    background-color: #FFB399;
+    color: #000;
+  }
+
+  main {
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: rgb(181, 150, 137);
+  }
+
+  form {
+    background-color: #f2f2f2;
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid rgb(181, 150, 137);
+  }
+
+  label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-size: 14px;
+    color: #333;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #e9e9e9;
+    margin-bottom: 15px;
+  }
+
+  .fila {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .pequeno {
+    width: 45%;
+    text-align: center;
+  }
+
+  button {
+    background-color: rgb(255,229,204);
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  button:hover {
+    background-color: rgb(181, 150, 137);
+  }
+
+  footer {
+    background-color: rgb(255, 200, 204);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 30px 20px;
+    font-size: 14px;
+    color: #5a4037;
+    margin-top: 40px;
+  }
+
+  footer .columna {
+    min-width: 150px;
+    margin-bottom: 20px;
+  }
+
+  footer p {
+    margin: 4px 0;
+  }
+
+  @media (max-width: 768px) {
+    header {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    nav ul {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fila {
+      flex-direction: column;
+    }
+
+    .pequeno {
+      width: 100%;
+    }
+  }
+</style>
+
+<body>
+  <header>
+    <div class="logo-container">
+        <img src="img_logo/logo.jpg" alt="Logo" class="logo">
+        <h1>Patitas Felices</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="sedes.html">Sedes</a></li>
+        <li><a href="familia.html">Familia</a></li>
+        <li><a href="exitos.html">Éxitos</a></li>
+        <li><a href="agenda.html">Reservaciones</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Agenda su cita</h1>
+
+    <form onsubmit="mostrarDatos(event)">
+      <label>Nombres y Apellidos</label>
+      <input type="text" id="nombre" placeholder="Escribe tu nombre aquí..." required>
+
+      <label>Mail</label>
+      <input type="email" id="mail" placeholder="Escribe tu mail aquí..." required>
+
+      <label>Celular</label>
+      <input type="tel" id="celular" placeholder="Escribe tu celular aquí..." required>
+
+      <label>Motivo de visita</label>
+      <input type="text" id="motivo" placeholder="Escribe el motivo aquí..." required>
+
+      <div class="fila">
+        <input type="time" id="hora" class="pequeno" required>
+        <input type="date" id="fecha" class="pequeno" required>
+      </div>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer id="contacto">
+    <div class="columna">
+      <p><strong>Políticas y términos</strong></p>
+      <p>Libro de reclamaciones</p>
+      <p>Aviso de cookies</p>
+    </div>
+
+    <div class="columna">
+      <p><strong>Redes sociales</strong></p>
+      <p>Facebook</p>
+      <p>Instagram</p>
+      <p>Tik Tok</p>
+    </div>
+
+    <div class="columna">
+      <p><strong>Contacto</strong></p>
+      <p>999 888 777</p>
+      <p>patitas_felices@gmail.com</p>
+    </div>
+
+    <div class="columna">
+      <p><strong>Sedes</strong></p>
+      <p>Sede San Miguel - Av. Universitaria 735</p> 
+      <p>Sede Miraflores - Av. Jose Larco 595</p> 
+      <p>Sede Surco - Av. Caminos del Inca 3459</p>
+    </div>
+  </footer>
+</body>
+</html>

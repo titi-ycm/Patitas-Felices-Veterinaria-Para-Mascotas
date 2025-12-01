@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patitas Felices - Nuestras Sedes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+ <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body{
+            background-color: rgba(255, 229, 204, 0.3);
+        }
+
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo {
+            height: 70px;
+            width: auto;
+            border-radius: 10px;
+        }
+      
+
+        header {
+            background-color: rgb(255, 200, 204);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+        }
+
+        header .logo-text {
+            font-weight: bold;
+            color: #5a4037;
+        }
+
+        header nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        header nav ul li {
+            margin-left: 10px;
+        }
+
+        header nav ul li a {
+            text-decoration: none;
+            color: #5a4037;
+            font-size: 14px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap; 
+            justify-content: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5a4037;
+            font-size: 14px;
+            padding: 6px 10px;
+            border-radius: 5px;
+        }
+
+        nav a:hover,
+        nav a:active {
+            background-color: #FFB399; 
+            color: #000; 
+        }
+
+        main {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 30px;
+            color: rgb(181, 150, 137);
+        }
+
+        .imagen-sede {
+            width: 90%;
+            max-width: 900px;
+            height: 400px;
+            margin: 40px auto;
+            border: 1px solid rgb(181, 150, 137);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        #mapa-iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contenido-sedes {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 90%;
+            max-width: 900px;
+            margin: 40px auto;
+        }
+
+        .columna-sede {
+            width: 90%;
+            background-color: #f2f2f2;
+            padding: 20px;
+            border: 1px solid rgb(181, 150, 137);
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        .item-sede {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            gap: 10px;
+        }
+
+        .item-sede input[type="radio"] {
+            transform: scale(1.3);
+        }
+
+        .item-sede p {
+            font-size: 15px;
+            color: #5a4037;
+        }
+
+        footer {
+            background-color: rgb(255, 200, 204);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 30px 20px;
+            font-size: 14px;
+            color: #5a4037;
+            margin-top: 40px;
+        }
+
+        footer .columna {
+            min-width: 150px;
+            margin-bottom: 20px;
+        }
+
+        footer p {
+            margin: 4px 0;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 15px 10px;
+            }
+
+            header nav ul {
+                margin-top: 10px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            header nav ul li {
+                margin: 0 5px;
+            }
+
+            .columna-sede {
+                width: 100%;
+            }
+
+            footer {
+                padding: 20px 10px;
+                text-align: center;
+            }
+            
+            footer .columna {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="img_logo/logo.jpg" alt="Logo" class="logo">
+            <h1 class="logo-text">Patitas Felices</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="sedes.html">Sedes</a></li>
+                <li><a href="familia.html">Familia</a></li>
+                <li><a href="exitos.html">Éxitos</a></li>
+                <li><a href="agenda.html">Reservaciones</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Nuestras sedes</h1>
+
+        <div class="imagen-sede">
+            <iframe 
+                id="mapa-iframe"
+                title="Mapa"
+                src="https://maps.google.com/maps?q=Av.%20Universitaria%20735,%20San%20Miguel,%20Lima,%20Perú&t=&z=14&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+        </div>
+
+        <div class="contenido-sedes">
+            <div class="columna-sede" id="sede-list-container">
+            </div>
+        </div>
+    </main>
+
+    <footer id="contacto">
+        <div class="columna">
+            <p><strong>Políticas y términos</strong></p>
+            <p>Libro de reclamaciones</p>
+            <p>Aviso de cookies</p>
+        </div>
+
+        <div class="columna">
+            <p><strong>Redes sociales</strong></p>
+            <p>Facebook</p>
+            <p>Instagram</p>
+            <p>Tik Tok</p>
+        </div>
+
+        <div class="columna">
+            <p><strong>Contacto</strong></p>
+            <p>999 888 777</p>
+            <p>patitas_felices@gmail.com</p>
+        </div>
+
+        <div class="columna">
+            <p><strong>Sedes</strong></p>
+            <p>Sede San Miguel - Av. Universitaria 735</p>
+            <p>Sede Miraflores - Av. José Larco 595</p>
+            <p>Sede Surco - Av. Caminos del Inca 3459</p>
+        </div>
+    </footer>
+
+    <script>
+        const SEDES_DATA = [
+            { id: 'sanmiguel', nombre: "Sede San Miguel", query: "Av. Universitaria 735, San Miguel, Lima, Perú" },
+            { id: 'miraflores', nombre: "Sede Miraflores", query: "Av. José Larco 595, Miraflores, Lima, Perú" },
+            { id: 'surco', nombre: "Sede Santiago de Surco", query: "Av. Caminos del Inca 3459, Santiago de Surco, Lima, Perú" }
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            cargarListaSedes();
+
+            const defaultSede = SEDES_DATA[0];
+            const radioDefault = document.getElementById(defaultSede.id);
+            if (radioDefault) radioDefault.checked = true;
+        });
+
+        function cargarListaSedes() {
+            const container = document.getElementById('sede-list-container');
+            if (!container) return;
+
+            const title = document.createElement('h2');
+            title.textContent = "Elige una sede:";
+            container.appendChild(title);
+
+            SEDES_DATA.forEach(sede => {
+                const itemDiv = document.createElement('label');
+                itemDiv.className = 'item-sede';
+                itemDiv.htmlFor = sede.id;
+
+                const radio = document.createElement('input');
+                radio.type = 'radio';
+                radio.name = 'sede_selector';
+                radio.id = sede.id;
+                radio.value = sede.id;
+                radio.onchange = () => actualizarMapa(sede.id);
+
+                const text = document.createElement('p');
+                const direccion = sede.query.split(',')[0];
+                text.textContent = `${sede.nombre} (${direccion})`;
+
+                itemDiv.appendChild(radio);
+                itemDiv.appendChild(text);
+
+                container.appendChild(itemDiv);
+            });
+        }
+
+        function actualizarMapa(sedeId) {
+            const iframe = document.getElementById('mapa-iframe');
+            const sede = SEDES_DATA.find(s => s.id === sedeId);
+
+            if (!sede || !iframe) return;
+
+            const encoded = encodeURIComponent(sede.query);
+            iframe.src = `https://maps.google.com/maps?q=${encoded}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+        }
+    </script>
+
+</body>
+</html>

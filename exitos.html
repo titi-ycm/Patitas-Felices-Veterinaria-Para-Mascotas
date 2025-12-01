@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patitas Felices - Casos de Éxito</title>
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    body {
+        background-color: #F9EFE8; 
+        color: #5a4037;
+    }
+
+    header {
+        background-color: #FFC8CC; 
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-container {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 50px;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    header h1 {
+        font-size: 20px;
+        color: #5a4037;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap; 
+        justify-content: center;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #5a4037;
+        font-size: 14px;
+        padding: 6px 10px;
+        border-radius: 5px;
+    }
+
+    nav a:hover,
+    nav a:active {
+        background-color: #FFB399; 
+        color: #000; 
+    }
+
+   
+    .banner {
+        height: 260px;
+        width: 100%;
+        
+        background:
+            linear-gradient(
+                to bottom,
+                rgba(255, 182, 193, 0.55),
+                rgba(255, 247, 240, 0.95)
+            ),
+            url("Img_exitos/Portada.webp"); 
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+   
+    .casos {
+        width: 80%;
+        margin: 50px auto;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .caso {
+        display: flex;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    
+    .caso .imagen {
+        width: 310px;
+        height: 250px;
+        border-radius: 15px;
+        overflow: hidden;
+        background-color: #FFB399;
+        flex-shrink: 0;
+    }
+
+    .caso .imagen img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .caso .texto h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+        color: #5a4037;
+    }
+
+    .caso .texto p {
+        font-size: 14px;
+        color: #5a4037;
+        text-align: justify;
+        line-height: 1.4;
+    }
+
+    footer {
+        background-color: #F5BFC1; 
+        padding: 30px 40px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        font-size: 14px;
+        color: #5a4037;
+    }
+
+    footer h4 {
+        font-size: 15px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+
+    @media (max-width: 800px) {
+        header {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+        }
+
+        nav ul {
+            flex-direction: column;
+            gap: 10px;
+            padding: 0;
+        }
+
+        nav a {
+            display: block;
+            font-size: 16px;
+        }
+
+        .banner {
+            height: 200px;
+        }
+
+        .casos {
+            width: 90%;
+            margin: 30px auto;
+            gap: 40px;
+        }
+
+        .caso {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 15px;
+        }
+
+        .caso .imagen {
+            width: 90%;
+            height: 230px;
+        }
+    }
+</style>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="img_logo/logo.jpg" alt="" class="logo">
+            <h1>Patitas Felices</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="sedes.html">Sedes</a></li>
+                <li><a href="familia.html">Familia</a></li>
+                <li><a href="exitos.html">Éxitos</a></li>
+                <li><a href="agenda.html">Reservaciones</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="banner"></section>
+
+    
+    <section class="casos">
+
+        
+        <div class="caso">
+            <div class="imagen">
+                <img src="Img_exitos/Mascota_1.png">
+            </div>
+
+            <div class="texto">
+                <h3>Max y Toby</h3>
+                <p>
+                    Max y Toby fueron encontrados en la carretera, desnutridos y con signos de deshidratación. Ambos perros
+                    mostraban miedo extremo al contacto humano y presentaban problemas de piel debido a la falta de cuidado.
+                    Gracias al equipo de Patitas Felices, recibieron tratamiento dermatológico, vitaminas y una dieta supervisada.
+                    Poco a poco comenzaron a confiar nuevamente en las personas, aceptando caricias y demostrando afecto.
+                    Después de un mes recuperaron peso, energía y alegría. Hoy viven juntos en un nuevo hogar donde duermen
+                    en la misma camita, disfrutan paseos diarios y han encontrado una familia que los ama. Su adopción conjunta
+                    fue un éxito total.
+                </p>
+            </div>
+        </div>
+
+        
+        <div class="caso">
+            <div class="imagen">
+                <img src="Img_exitos/Mascota_2.png">
+            </div>
+
+            <div class="texto">
+                <h3>Rocky</h3>
+                <p>
+                    Rocky llegó a Patitas Felices después de ser encontrado en un parque con una fuerte infección en una pata.
+                    También tenía fiebre, pérdida de apetito y anemia leve. Con limpieza quirúrgica, antibióticos y control veterinario,
+                    Rocky comenzó a mejorar rápidamente. A pesar de su dolor, siempre movía la cola para saludar a todos.
+                    En dos semanas caminaba con normalidad y recuperó su energía. Hoy vive feliz con una familia que lo pasea
+                    todas las mañanas y le da el hogar cálido que merecía.
+                </p>
+            </div>
+        </div>
+
+        
+        <div class="caso">
+            <div class="imagen">
+                <img src="Img_exitos/Mascota_3.png">
+            </div>
+
+            <div class="texto">
+                <h3>Luna</h3>
+                <p>
+                    Luna fue abandonada cerca de un mercado con tan solo 8 meses de edad. Estaba extremadamente delgada y 
+                    mostraba señales de estrés por maltrato. Su rehabilitación emocional fue fundamental: sesiones de socialización,
+                    juegos supervisados y una dieta adecuada le devolvieron su confianza. A las tres semanas ya corría por el patio,
+                    buscaba caricias y mostraba su personalidad juguetona. Una pareja joven decidió adoptarla y hoy Luna disfruta
+                    de una vida llena de amor, paseos y cuidados. Su cambio fue inspirador.
+                </p>
+            </div>
+        </div>
+
+        
+        <div class="caso">
+            <div class="imagen">
+                <img src="Img_exitos/Mascota_4.png">
+            </div>
+
+            <div class="texto">
+                <h3>Bruno</h3>
+                <p>
+                    Bruno fue encontrado cerca de un río, empapado y temblando de frío. Presentaba desnutrición moderada y una 
+                    infección respiratoria. Recibió suero, medicamentos y comida suave durante varios días. Con el tiempo recuperó 
+                    peso, energía y un pelaje brillante. Su carácter dulce lo convirtió en el favorito del refugio. Una familia con dos niños 
+                    lo adoptó y hoy Bruno disfruta de un hogar lleno de juegos, paseos y cariño. Su transformación fue increíble.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer id="contacto">
+        <div>
+            <h4>Políticas y términos</h4>
+            <p>Libro de reclamaciones</p>
+            <p>Aviso de cookies</p>
+        </div>
+
+        <div>
+            <h4>Redes sociales</h4>
+            <p>Facebook</p>
+            <p>Instagram</p>
+            <p>Tik Tok</p>
+        </div>
+
+        <div>
+            <h4>Contacto</h4>
+            <p>999 777 888</p>
+            <p>patitas_felices@gmail.com</p>
+        </div>
+
+        <div>
+            <h4>Sedes</h4>
+            <p>Sede San Miguel - Av. Universitaria 735</p> 
+            <p>Sede Miraflores - Av. Jose Larco 595</p> 
+            <p>Sede Surco - Av. Caminos del Inca 3459</p>
+        </div>
+    </footer>
+
+</body>
+</html>

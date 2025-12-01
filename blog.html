@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas Felices - Comunidad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+  * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px; 
+}
+    
+.logo-container h1 {
+    margin: 0; 
+    padding: 0;
+}
+
+.logo {
+    height: 70px;
+    width: auto;
+    border-radius: 10px;
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #3E3E3E;
+}
+
+body{
+  background-color: rgba(255, 229, 204, 0.3);
+}
+
+header {
+    background-color: #F5BFC1;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #5a4037;
+  margin: 0 10px;
+  font-size: 14px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap; 
+  justify-content: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5a4037;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+nav a:hover,
+nav a:active {
+  background-color: #FFB399; 
+  color: #5a4037; 
+}
+
+.espacio {
+  background-color: rgba(255, 229, 204, 0.3);
+} 
+
+.titulo {
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(255, 182, 193, 0.6), 
+      rgb(255, 247, 240)        
+    ), url(Img_blog/Portada.webp); 
+    
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding: 90px 30px;
+  color: #5a4037;
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.buscador {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.buscador input {
+  width: 50%;
+  padding: 10px;
+  border-radius: 15px;
+  border: 1px solid rgb(255,229,204);
+}
+
+.buscador button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 15px;
+  background-color: rgb(255,229,204);
+  cursor: pointer;
+}
+
+main {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 20px 40px;
+  gap: 40px;
+  color: #5a4037;
+}
+
+.faq {
+  flex: 1;
+}
+
+.foro {
+  flex: 2.75;
+}
+
+h3 {
+    color: rgb(181, 150, 137);
+}
+
+.faq h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.faq p {
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.comentario {
+  margin-bottom: 30px;
+}
+
+.usuario {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.foto {
+    width: 40px;
+    height: 40px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.nombre {
+  font-weight: bold;
+}
+
+.texto {
+  margin-left: 50px;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.botones {
+  display: flex;
+  gap: 10px;
+  margin-left: 50px;
+}
+
+.botones button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 10px;
+  background-color: #d9d9d9;
+  cursor: pointer;
+}
+
+.unete {
+  text-align: center;
+  margin: 30px 0;
+}
+
+footer {
+  background-color: rgb(255, 200, 204);
+  display: flex;
+  justify-content: space-around;
+  padding: 25px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #5a4037;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 8px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .buscador {
+    flex-direction: column;
+  }
+
+  .buscador input {
+    width: 90%;
+  }
+
+  main {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+  }
+
+  .faq, .foro {
+    width: 100%;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+</style>
+
+<body>
+<header>
+    <div class="logo-container">
+        <img src="img_logo/logo.jpg" alt=" " class="logo">
+        <h1>Patitas Felices</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="sedes.html">Sedes</a></li>
+            <li><a href="familia.html">Familia</a></li>
+            <li><a href="exitos.html">Éxitos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="espacio"></div>
+
+<div class="titulo"></div>
+
+<div class="buscador">
+  <input type="text" placeholder="Escribe aquí...">
+  <button>Buscar</button>
+</div>
+
+<main>
+  <section class="faq">
+    <h3>Preguntas Frecuentes</h3>
+    <p>¿Cuanta cantidad de comida debo darle a mi mascota?</p>
+    <p>¿Tienen seguro?</p>
+    <p>¿Tienen servicio de delivery?</p>
+    <p>¿Que puedo hacer para que mi mascota no sufra con los pirotécnicos de las fiestas?</p>
+    <p>¿Aquí esterilizan?</p>
+    <p>¿Mi perro se puede bañar en seco?</p>
+    <p>¿Cada cuánto tiempo debo bañar a mi perro si tiene pelo largo?</p>
+  </section>
+
+  <section class="foro">
+    <div class="comentario">
+      <div class="usuario">
+        <div class="foto">
+          <img src="Img_blog/usuario2.jpg" alt="">
+        </div>
+        <div class="nombre">yesiabdc__</div>
+      </div>
+      <div class="texto">
+        Hola a todos. Tengo una perrita de 2 años, Luna, y desde hace una semana se rasca como si no hubiera un mañana. La he revisado y no veo pulgas, pero sí la siento más inquieta de lo normal. Le cambié el shampoo hace poco, no sé si eso tenga algo que ver. Me preocupa porque ya se hizo una pequeña irritación detrás de la oreja.<br><br>
+        Mi pregunta: ¿Será alergia? ¿O debo cambiar de shampoo otra vez?
+      </div>
+      <div class="botones">
+        <button>Like 200</button>
+        <button>(0) 200</button>
+        <button>Compartir</button>
+      </div>
+    </div>
+
+    <input type="text" placeholder="Únete a la conversación..." style="width:100%;padding:10px;border:none;border-radius:15px;background-color:#e6e6e6;margin-bottom:20px;">
+
+    <div class="comentario">
+      <div class="usuario">
+        <div class="foto">
+           <img src="Img_blog/usuario1.jpeg" alt="dan"> 
+        </div>
+        <div class="nombre">danflo.smdn_</div>
+      </div>
+      <div class="texto">
+        Ayer por la noche, mi perro Bruno estaba acostado tranquilo, cuando de repente levantó la cabeza, se quedó mirando un punto fijo en la pared y empezó a gruñir muy bajito. Luego caminó lentamente hacia la puerta y ladró como si alguien estuviera ahí… ¡pero no había nada! Yo vivo sola y casi me da un paro.
+      </div>
+      <div class="botones">
+        <button>Like 200</button>
+        <button>(0) 200</button>
+        <button>Responder</button>
+      </div>
+
+      <div class="comentario" style="margin-left: 50px; border-left: 2px solid #ccc; padding-left: 20px; margin-top: 15px;">
+        <div class="usuario">
+          <div class="foto">
+              <img src="Img_blog/ropopo.jpeg" alt="">
+          </div>
+          <div class="nombre">lukawantutri</div>
+        </div>
+        <div class="texto">
+          Tranquila, los perros tienen el oído y olfato súper desarrollados. Puede haber sido un ruido que tú no escuchaste, un olor nuevo o incluso un insecto. Si lo hace seguido, podría ser ansiedad por vigilancia. No te asustes: más “fantasma” hay en la cuenta del banco que en tu casa 😅.
+        </div>
+        <div class="botones">
+          <button>Like 200</button>
+          <button>(0) 200</button>
+          <button>Responder</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contacto">
+  <div>
+    <p><b>Políticas y términos</b></p>
+    <p>Libro de reclamaciones</p>
+    <p>Aviso de cookies</p>
+  </div>
+  <div>
+    <p><b>Redes sociales</b></p>
+    <p>Facebook</p>
+    <p>Instagram</p>
+    <p>Tik Tok</p>
+  </div>
+  <div>
+    <p><b>Contacto</b></p>
+    <p>999 888 777</p>
+    <p>patitas_felices@gmail.com</p>
+  </div>
+  <div>
+    <p><strong>Sedes</strong></p>
+    <p>Sede San Miguel - Av. Universitaria 735</p> 
+    <p>Sede Miraflores - Av. Jose Larco 595</p> 
+    <p>Sede Surco - Av. Caminos del Inca 3459</p>  
+</footer>
+</body>
+</html>

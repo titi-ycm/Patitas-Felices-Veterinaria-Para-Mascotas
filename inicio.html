@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patitas Felices</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif; 
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    height: 70px;
+    width: auto;
+    border-radius: 10px;
+}
+
+header {
+  background-color: #FFC8CC; 
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;  
+}
+
+header h1 {
+  font-size: 20px;
+  color: #5a4037; 
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap; 
+  justify-content: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5a4037;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+
+nav a:hover,
+nav a:active {
+  background-color: #FFB399; 
+  color: #000; 
+}
+
+
+.banner {
+  background-color: #E5C8B8; 
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.clinica {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background-color: #fffaf9;
+  flex-wrap: wrap; 
+}
+
+.clinica .texto {
+  width: 60%;
+  min-width: 250px;
+}
+
+.clinica h2 {
+  color: #B59689; 
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.clinica p {
+  color: #5a4037;
+  line-height: 1.5;
+}
+
+.clinica .imagen-cuadro {
+  width: 200px;
+  height: 200px;
+  background-color: #FFB399;
+  border-radius: 10px;
+}
+
+
+.servicios {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #FFEFEF;
+}
+
+.servicios h2 {
+  color: #5a4037; 
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.servicios-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.servicio {
+  text-align: center;
+}
+
+.servicio .imagen-cuadro {
+  width: 120px;
+  height: 120px;
+  background-color: #FFB399;
+  border-radius: 15px;
+  margin: 0 auto 10px;
+  background-size: cover;
+  background-position: center;
+}
+
+.servicio p {
+  color: #5a4037; 
+  font-weight: bold;
+}
+
+
+.doctor {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  gap: 20px;
+  background-color: #fffaf9;
+
+}
+
+.doctor .imagen-cuadro {
+  width: 180px;
+  height: 180px;
+  background-color: #E5C8B8;
+  border-radius: 10px;
+}
+
+.doctor h3 {
+  color: #B59689; 
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.doctor p {
+  color: #5a4037;
+  line-height: 1.5;
+}
+
+
+footer {
+  background-color: #E5C8B8; 
+  display: flex;
+  justify-content: space-around;
+  padding: 30px 10px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.footer-col {
+  min-width: 150px;
+  margin-bottom: 15px;
+}
+
+
+.footer-col strong {
+  color: #5a4037; 
+  font-weight: bold;
+}
+
+
+.footer-col p {
+  font-size: 13px;
+  color: #5a4037;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .clinica {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .clinica .texto {
+    width: 100%;
+  }
+
+  .doctor {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .doctor .imagen-cuadro {
+    margin-bottom: 20px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .banner {
+    height: 180px;
+  }
+}
+</style>
+
+<body>
+    
+  <header>
+    
+    <div class="logo-container">
+        <img src="img_logo/logo.jpg" alt=" " class="logo">
+        <h1>Patitas Felices</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="sedes.html">Sedes</a></li>
+        <li><a href="familia.html">Familia</a></li>
+        <li><a href="exitos.html">Éxitos</a></li>
+        <li><a href="agenda.html">Reservaciones</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="banner">
+    <img src="img_inicio/img_banner.jpg" alt="Banner" style="width: 100%; height: 100%; object-fit: cover;">
+  </section>
+
+  
+  <section class="clinica">
+    <div class="texto">
+      <h2>Nuestra Clínica</h2>
+      <p>En Patitas Felices somos una clínica veterinaria dedicada al bienestar integral de tus mascotas. Contamos con más de 12 años de experiencia brindando atención especializada con amor, compromiso y profesionalismo.
+      Ofrecemos consultas, emergencias, laboratorio, vacunación y hospitalización. Nuestro equipo está conformado por médicos veterinarios certificados y auxiliares que trabajan para garantizar salud, comodidad y seguridad.
+      Creemos que cada mascota merece una vida plena, y nuestra misión es acompañarte en ese camino asegurando un cuidado responsable y de calidad.</p>
+    </div>
+    <img src="img_inicio/img_consultorio.png" alt="Imagen" class="imagen-cuadro cuadro-img">
+  </section>
+
+  
+  <section class="servicios">
+    <h2>Servicios</h2>
+    <div class="servicios-grid">
+      <div class="servicio">
+        <img src="img_inicio/img_ciguria.jpg" alt="Imagen" class="imagen-cuadro cuadro-img">
+        <p>Cirugía</p>
+      </div>
+      <div class="servicio">
+        <img src="img_inicio/img_odontologia.jpg" alt="Imagen" class="imagen-cuadro cuadro-img">
+        <p>Odontología</p>
+      </div>
+      <div class="servicio">
+        <img src="img_inicio/img_dermatologia.jpg" alt="Imagen" class="imagen-cuadro cuadro-img">
+        <p>Dermatología</p>
+      </div>
+      <div class="servicio">
+        <img src="img_inicio/img-medicina_interna.jpg" alt="Imagen" class="imagen-cuadro cuadro-img">
+        <p>Medicina Interna</p>
+      </div>
+      <div class="servicio">
+        <img src="img_inicio/img_nutricion.jpg" alt="Imagen" class="imagen-cuadro cuadro-img">
+        <p>Nutrición</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="doctor">
+    <img src="img_inicio/img_doctor.jpg" alt="Imagen" class="imagen-cuadro cuadro-img">
+    <div class="texto">
+      <h3>Consejo del Dr. Ramírez - Especialista en Medicina Interna</h3>
+      <p>"Recuerda que una mascota sana es una mascota feliz. Mantén al día las vacunas, realiza chequeos anuales y no ignores cambios en su apetito o comportamiento. El cuidado preventivo es la clave para una vida larga y saludable."</p>
+    </div>
+  </section>
+
+  
+  <footer id="contacto">
+    <div class="footer-col">
+      <p><strong>Políticas y términos</strong></p>
+      <p>Libro de reclamaciones</p>
+      <p>Aviso de cookies</p>
+    </div>
+
+    <div class="footer-col">
+      <p><strong>Redes sociales</strong></p>
+      <p>Facebook</p>
+      <p>Instagram</p>
+      <p>Tik Tok</p>
+    </div>
+
+    <div class="footer-col">
+      <p><strong>Contacto</strong></p>
+      <p>999 888 777</p>
+      <p>patitasfelices@gmail.com</p>
+    </div>
+
+   <div class="footer-col"> <p><strong>Sedes</strong></p> 
+    <p>Sede San Miguel - Av. Universitaria 735</p> 
+    <p>Sede Miraflores - Av. Jose Larco 595</p> 
+    <p>Sede Surco - Av. Caminos del Inca 3459</p>  
+  </div>

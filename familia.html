@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patitas Felices - Familia</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo {
+      height: 70px;
+      width: auto;
+      border-radius: 10px;
+    }
+
+    body {
+      background-color: #f8e3e6;
+      color: #4E3629;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #FFC8CC;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+    }
+
+    header h1 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #4E3629;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #5a4037;
+      font-size: 14px;
+      padding: 6px 10px;
+      border-radius: 5px;
+    }
+
+    nav a:hover,
+    nav a:active {
+      background-color: #FFB399;
+      color: #000;
+    }
+
+    
+    .titulo {
+      width: 100vw; 
+      height: 250px; 
+      background: 
+        linear-gradient(
+          to bottom,
+          rgba(255, 182, 193, 0.6),
+          rgba(255, 247, 240, 0.8)
+        ),
+        url(Img_blog/Portada.webp);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #5a4037;
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 0px; 
+    }
+
+    main {
+      flex: 1;
+      padding: 0 10%;
+      background-color: #FFF6F3;
+    }
+
+    
+    main h1 {
+      margin: 0 0 20px 0; 
+      text-align: center;
+      color: #4E3629;
+      font-weight: 600;
+      font-size: 2rem;
+    }
+
+    .doctor-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      justify-items: center;
+      margin-bottom: 60px;
+    }
+
+    .doctor-card {
+      width: 220px;
+      height: 250px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      background-color: #F5CAC3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .doctor-foto {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .doctor-info {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 40px;
+      gap: 20px;
+    }
+
+    .doctor-text {
+      flex: 1;
+    }
+
+    .doctor-text h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: #4E3629;
+    }
+
+    .doctor-text p {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #6E4B3A;
+    }
+
+    footer {
+      background-color: #FFC8CC;
+      padding: 30px 10%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      font-size: 14px;
+      color: #4E3629;
+    }
+
+    footer h4 {
+      font-size: 15px;
+      margin-bottom: 10px;
+      color: #4E3629;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    footer ul li {
+      margin-bottom: 5px;
+    }
+
+    footer ul li a {
+      text-decoration: none;
+      color: #4E3629;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .doctor-info {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .doctor-text {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="img_logo/logo.jpg" alt=" " class="logo" />
+      <h1>Patitas Felices</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="sedes.html">Sedes</a></li>
+        <li><a href="familia.html">Familia</a></li>
+        <li><a href="exitos.html">Éxitos</a></li>
+        <li><a href="agenda.html">Reservaciones</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <div class="titulo"></div>
+
+  <main>
+    <h1>Doctores</h1>
+    <div class="doctor-grid">
+      <div class="doctor-card">
+        <img src="img_familia/img_doc_01.jpg" class="doctor-foto" />
+      </div>
+      <div class="doctor-card">
+        <img src="img_familia/img_doc_02.jpg" class="doctor-foto" />
+      </div>
+      <div class="doctor-card">
+        <img src="img_familia/img_doc_03.jpg" class="doctor-foto" />
+      </div>
+    </div>
+
+    
+    <div class="doctor-info">
+      <div class="doctor-card">
+        <img src="img_familia/img_doctor_1.jpg" class="doctor-foto" />
+      </div>
+      <div class="doctor-text">
+        <h3>Dr. Sebastián Ruiz - Especialista en animales exóticos</h3>
+        <p>
+          Con más de 10 años de experiencia en atención de aves, reptiles y pequeños mamíferos.
+          Su enfoque es garantizar bienestar, seguridad y un tratamiento adecuado para especies no convencionales.
+        </p>
+      </div>
+    </div>
+
+   
+    <div class="doctor-info">
+      <div class="doctor-text">
+        <h3>Dra. Camila Torres - Medicina interna y diagnóstico clínico</h3>
+        <p>
+          Reconocida por su precisión diagnóstica y atención cálida. Cuenta con amplia trayectoria en control preventivo, patologías crónicas y cuidados de emergencia.
+        </p>
+      </div>
+      <div class="doctor-card">
+        <img src="img_familia/img_doctor_2.jpg" class="doctor-foto" />
+      </div>
+    </div>
+
+  
+    <div class="doctor-info">
+      <div class="doctor-card">
+        <img src="img_familia/img_doctor_3.jpg" class="doctor-foto" />
+      </div>
+      <div class="doctor-text">
+        <h3>Dr. Andrés Medina - Cirugía y traumatología</h3>
+        <p>
+          Especializado en intervenciones quirúrgicas de alta complejidad y recuperación postoperatoria.
+          Su prioridad es brindar soluciones seguras, precisas y compasivas.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer id="contacto">
+    <div>
+      <h4>Políticas y términos</h4>
+      <ul>
+        <li><a href="#">Libro de reclamaciones</a></li>
+        <li><a href="#">Aviso de cookies</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Redes sociales</h4>
+      <ul>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">TikTok</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li>999 888 777</li>
+        <li>patitasfelices@gmail.com</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Sedes</h4>
+      <p>Sede San Miguel - Av. Universitaria 735</p>
+      <p>Sede Miraflores - Av. Jose Larco 595</p>
+      <p>Sede Surco - Av. Caminos del Inca 3459</p>
+    </div>
+  </footer>
+</body>
+</html>
